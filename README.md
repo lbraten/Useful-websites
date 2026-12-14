@@ -11,6 +11,7 @@
 
 ### Cybersecurity
 - https://intelbase.is/
+- https://usersearch.com/ — Freemium username, email and phone research with public and premium data in one platform. Some username searches need no account; full access requires an account, and premium data is paid.
 - https://temp-mail.org/
 - https://deletebin.org/
 - https://emailosint.org/
