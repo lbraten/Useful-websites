@@ -1,6 +1,7 @@
 ### Editing
 - https://www.photopea.com/
 - https://pikimov.com/
+- https://www.lobbyclip.com/ — Two-photo hotel-lobby duo videos; paid MP4 generation with free layout previews.
 
 ### Design
 - https://www.fffuel.co/
